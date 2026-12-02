@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Late Payment Fee Calculator + Reminder Email</title><meta name="description" content="Calculate late fees on an overdue invoice and copy a polite payment reminder email."><link rel="stylesheet" href="style.css"></head><body><div class="wrap"><nav id="nav"></nav>
+<h1>Late payment calculator</h1><p class="sub">See what an overdue invoice has grown to, and copy a reminder email.</p>
+<div class="card"><div class="grid">
+<div><label>Currency</label><select id="cur"><option>USD</option><option>EUR</option><option>GBP</option><option>MYR</option><option>SGD</option><option>AUD</option><option>CAD</option></select></div>
+<div><label>Invoice amount</label><input id="amt" type="number" value="1000"></div>
+<div><label>Due date</label><input id="due" type="date"></div>
+<div><label>Today</label><input id="today" type="date"></div>
+<div><label>Late interest % per month</label><input id="pct" type="number" value="1.5"></div>
+<div><label>Flat late fee</label><input id="flat" type="number" value="0"></div>
+<div><label>Client name</label><input id="cn" value="there"></div><div><label>Invoice number</label><input id="in" value="INV-001"></div></div></div>
+<div class="card"><div class="mut">Total now due</div><div class="big" id="tot"></div>
+<div class="kv"><span>Days overdue</span><b id="days"></b></div><div class="kv"><span>Interest</span><b id="int"></b></div><div class="kv"><span>Flat fee</span><b id="fl"></b></div></div>
+<div class="card"><label>Reminder email</label><textarea id="mail" rows="9"></textarea><br><br><button onclick="navigator.clipboard.writeText($('mail').value)">Copy email</button></div>
+<div class="card noprint"><h2 style="margin-top:0">About late payment fees</h2><h3>Can I charge late fees?</h3><p class="mut">Only if your contract or invoice terms say so, and local law may cap interest. Check the rules where you and your client are based.</p><h3>What is a common late fee?</h3><p class="mut">1–2% per month or a small flat fee is typical. This tool does not provide legal advice.</p><h3>When should I send a reminder?</h3><p class="mut">Send a friendly reminder a few days before the due date, and another the day after if unpaid.</p></div>
+<div id="cta"></div><footer>Runs entirely in your browser. Nothing is uploaded. · <a href="privacy.html">Privacy</a></footer></div><script src="config.js"></script><script src="common.js"></script><script src="late.js"></script><script>nav("late-fee.html");cta();</script></body></html>

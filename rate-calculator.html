@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Freelance Rate Calculator — find your hourly rate</title><meta name="description" content="Calculate the hourly rate a freelancer needs to hit an income goal after taxes, expenses and unpaid time."><link rel="stylesheet" href="style.css"></head><body><div class="wrap"><nav id="nav"></nav>
+<h1>Freelance rate calculator</h1><p class="sub">Find the hourly rate you need to reach your income goal.</p>
+<div class="card"><div class="grid">
+<div><label>Currency</label><select id="cur"><option>USD</option><option>EUR</option><option>GBP</option><option>MYR</option><option>SGD</option><option>AUD</option><option>CAD</option><option>INR</option></select></div>
+<div><label>Desired yearly take-home income</label><input id="inc" type="number" value="60000"></div>
+<div><label>Yearly business expenses (software, gear…)</label><input id="exp" type="number" value="3000"></div>
+<div><label>Tax rate %</label><input id="tax" type="number" value="20"></div>
+<div><label>Weeks off per year (holiday, sick)</label><input id="off" type="number" value="6"></div>
+<div><label>Working hours per week</label><input id="hpw" type="number" value="40"></div>
+<div><label>% of working time that is billable</label><input id="bill" type="number" value="60"></div>
+<div><label>Profit buffer %</label><input id="buf" type="number" value="10"></div>
+</div></div>
+<div class="card"><div class="mut">Minimum hourly rate</div><div class="big" id="hr">—</div>
+<div class="kv"><span>Day rate (8h)</span><b id="dr"></b></div>
+<div class="kv"><span>Billable hours per year</span><b id="bh"></b></div>
+<div class="kv"><span>Revenue needed per year</span><b id="rev"></b></div>
+<div class="kv"><span>Revenue needed per month</span><b id="mo"></b></div></div>
+<div class="card noprint"><h2 style="margin-top:0">How is the rate calculated?</h2><h3>How is my freelance hourly rate calculated?</h3><p class="mut">We take your target take-home income, add business expenses and a profit buffer, gross it up for tax, then divide by the hours you can realistically bill in a year (after time off and unbillable work like admin and sales).</p><h3>What is a realistic billable percentage?</h3><p class="mut">Most freelancers bill 50–70% of their working hours. The rest goes to admin, marketing, and finding clients.</p><h3>Is this tax advice?</h3><p class="mut">No. Tax rules differ by country. Use your local effective tax rate as an estimate.</p></div>
+<div id="cta"></div><footer>Runs entirely in your browser. Nothing is uploaded. · <a href="privacy.html">Privacy</a></footer></div><script src="config.js"></script><script src="common.js"></script><script src="rate.js"></script><script>nav("rate-calculator.html");cta();</script></body></html>

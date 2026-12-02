@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jayniefer21-sketch.github.io/freelancekit/sitemap.xml

@@ -1,0 +1,6 @@
+function calc(){const c=$("cur").value;const d=Math.max(0,Math.floor((new Date($("today").value)-new Date($("due").value))/864e5)||0);
+ const i=num("amt")*num("pct")/100*(d/30),f=d>0?num("flat"):0,t=num("amt")+i+f;
+ $("days").textContent=d;$("int").textContent=money(i,c);$("fl").textContent=money(f,c);$("tot").textContent=money(t,c);
+ $("mail").value=d>0?`Hi ${$("cn").value},\n\nI hope you're well. This is a friendly reminder that invoice ${$("in").value} for ${money(num("amt"),c)} was due on ${$("due").value} and is now ${d} day${d>1?"s":""} overdue.\n\nPlease arrange payment at your earliest convenience.${(i+f)>0?" As per our terms, a late fee of "+money(i+f,c)+" applies, bringing the total to "+money(t,c)+".":""}\n\nIf you've already paid, please ignore this note and let me know. If there's an issue with the invoice, I'm happy to talk it through.\n\nThanks,`:`Hi ${$("cn").value},\n\nJust a reminder that invoice ${$("in").value} for ${money(num("amt"),c)} is due on ${$("due").value}.\n\nThanks,`;}
+const t=new Date().toISOString().slice(0,10);$("today").value=t;$("due").value=new Date(Date.now()-15*864e5).toISOString().slice(0,10);
+document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",calc));calc();

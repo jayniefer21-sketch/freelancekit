@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free Invoice Generator — PDF, no signup</title><meta name="description" content="Create a professional invoice online and save it as PDF. Free, private, no signup."><link rel="stylesheet" href="style.css"></head><body><div class="wrap"><nav id="nav"></nav>
+<h1>Invoice generator</h1><p class="sub noprint">Fill in the form, then press “Save as PDF”.</p>
+<div class="card"><div class="grid">
+<div><label>From (your name / business)</label><textarea id="from" rows="3"></textarea></div>
+<div><label>Bill to (client)</label><textarea id="to" rows="3"></textarea></div>
+<div><label>Invoice number</label><input id="no" value="INV-001"></div>
+<div><label>Currency</label><select id="cur"><option>USD</option><option>EUR</option><option>GBP</option><option>MYR</option><option>SGD</option><option>AUD</option><option>CAD</option></select></div>
+<div><label>Invoice date</label><input id="d1" type="date"></div>
+<div><label>Due date</label><input id="d2" type="date"></div>
+</div>
+<h3>Items</h3><div id="items"></div><button class="ghost noprint" onclick="addRow()">+ Add item</button>
+<div class="grid" style="margin-top:14px"><div><label>Tax %</label><input id="tax" type="number" value="0"></div><div><label>Discount</label><input id="disc" type="number" value="0"></div></div>
+<div style="margin-top:12px"><label>Notes / payment details</label><textarea id="notes" rows="3" placeholder="Bank account, PayPal, thank-you note…"></textarea></div></div>
+<div class="card"><div class="kv"><span>Subtotal</span><b id="sub"></b></div><div class="kv"><span>Discount</span><b id="dis"></b></div><div class="kv"><span>Tax</span><b id="tx"></b></div><div class="kv"><span>Total due</span><b class="big" id="tot"></b></div></div>
+<div class="noprint"><button onclick="window.print()">Save as PDF / Print</button> <button class="ghost" onclick="clearAll()">Clear</button></div>
+<div class="card noprint"><h2 style="margin-top:0">About this invoice generator</h2><h3>Is it really free?</h3><p class="mut">Yes. No signup, no watermark. Use Save as PDF in the print dialog.</p><h3>Is my data uploaded?</h3><p class="mut">No. Everything stays in your browser and is saved locally on your device only.</p><h3>What should an invoice include?</h3><p class="mut">Invoice number, dates, your and your client's details, itemised work, totals, tax if applicable, and payment instructions.</p></div>
+<div id="cta"></div><footer>Runs entirely in your browser. Nothing is uploaded. · <a href="privacy.html">Privacy</a></footer></div><script src="config.js"></script><script src="common.js"></script><script src="invoice.js"></script><script>nav("invoice.html");cta();</script></body></html>
