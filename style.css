@@ -21,3 +21,6 @@ table{width:100%;border-collapse:collapse}td,th{padding:6px;text-align:left}th{c
 .row{display:grid;grid-template-columns:3fr 1fr 1fr 1fr 30px;gap:6px;margin-bottom:6px}
 footer{margin-top:40px;color:var(--mut);font-size:13px;text-align:center}
 @media print{body{background:#fff;color:#000}nav,.noprint,footer{display:none!important}.card{border:0;background:#fff;padding:0}}
+
+.hero-banner{display:block;margin:0 0 22px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}.hero-banner img{display:block;width:100%;height:auto}.hero-banner:hover{border-color:var(--ac)}
+html{scroll-behavior:smooth}
